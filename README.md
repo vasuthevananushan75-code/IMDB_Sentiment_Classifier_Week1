@@ -1,38 +1,82 @@
-# IMDB Sentiment Classifier - Week 1
+# IMDB Sentiment Classifier – Week 1
 
 ## Project Overview
-A Machine Learning project that classifies IMDB movie reviews as Positive or Negative.
+A Machine Learning project that classifies IMDB movie reviews as Positive or Negative using Natural Language Processing (NLP).
 
 ## Dataset
-IMDB Dataset of 50K Movie Reviews.
+- IMDB Dataset of 50K Movie Reviews
+- Total Reviews: 50,000
+- Positive Reviews: 25,000
+- Negative Reviews: 25,000
 
 ## Technologies
 - Python
 - Pandas
+- NumPy
 - Scikit-learn
+- Matplotlib
+- Seaborn
 - CountVectorizer
 - Logistic Regression
+- Jupyter Notebook
 
 ## Methodology
-1. Data loading
-2. Text cleaning
-3. Label encoding
-4. Train-test split
-5. CountVectorizer
-6. Logistic Regression
-7. Model evaluation
+1. Data loading and exploration
+2. Class balance analysis
+3. Review length analysis and histogram
+4. Text cleaning and preprocessing
+5. Label encoding
+6. Train-test split (80:20)
+7. CountVectorizer (10,000 features)
+8. Logistic Regression training
+9. Model evaluation
+10. Custom sentiment predictions
 
 ## Model Performance
-Test Accuracy: 87.55%
+- Model: Logistic Regression
+- Training Reviews: 40,000
+- Testing Reviews: 10,000
+- Test Accuracy: 87.63%
+
+## Evaluation
+- Classification Report
+- Confusion Matrix
+- Five Custom Review Predictions
+
+## Project Files
+- `IMDB_Sentiment_Classifier_Week1.ipynb` – Complete Jupyter Notebook
+- `sentiment_classifier.py` – Python implementation
+- `sentiment_model.pkl` – Trained model
+- `vectorizer.pkl` – Saved CountVectorizer
+- `review_length_histogram.png` – Review length distribution
+- `week1_confusion_matrix.png` – Model evaluation chart
 
 ## How to Run
-1. Install dependencies:
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
+```
 
-2. Place IMDB Dataset.csv inside the data folder.
+Place `IMDB Dataset.csv` inside the `data` folder.
 
-3. Run:
+Run the Python script:
+
+```bash
 python sentiment_classifier.py
+```
 
-## Project
-SkillMe Machine Learning Internship - Week 1
+Or open the Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+## Dataset Source
+[Kaggle – IMDB Dataset of 50K Movie Reviews](https://www.kaggle.com/datasets/lakshmi25npathi/imdb-dataset-of-50k-movie-reviews)
+
+## Internship
+SkillMe Remote Machine Learning Internship – Week 1
+
+Project: NeuroNLP – Semantic Text Intelligence & Sentiment Studio
